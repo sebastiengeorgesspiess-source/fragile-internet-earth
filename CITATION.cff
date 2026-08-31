@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the upstream data publishers listed in the methods documentation."
+title: "Fragile Internet Earth"
+type: software
+version: 1.0.0
+date-released: 2026-08-31
+authors:
+  - family-names: Spiess
+    given-names: Sebastien
+url: "https://sebastienspiess.ch/internet/"
+repository-code: "https://github.com/sebastiengeorgesspiess-source/fragile-internet-earth"
+keywords:
+  - internet infrastructure
+  - submarine cables
+  - RIPE Atlas
+  - RIPE RIS
+  - network measurement
+
