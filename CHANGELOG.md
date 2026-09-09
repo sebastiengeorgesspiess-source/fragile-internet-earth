@@ -2,6 +2,11 @@
 
 This changelog documents the deployed observatory. This documentation update does not synchronize this repository's application code with the live 2.0.0 deployment. Public upstream data are not included.
 
+## 2.0.1 — 2026-09-09
+
+- Restore the existing CARTO basemap key accidentally omitted in 2.0.0 and bump the frontend asset version. No new credential or provider was introduced; measurement data are unchanged.
+- Three authenticated tiles returned valid PNGs. A downloaded tile was visually checked without the API-key watermark; frontend regression checks passed.
+
 ## 2.0.0 — 2026-09-09
 
 - Count 690 distinct cable IDs rather than 708 geometry features; expose source-labelled active/planned states and the 2026-03-12 source revision separately from retrieval time.
