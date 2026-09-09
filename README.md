@@ -1,5 +1,12 @@
 # Fragile Internet Earth
 
+## Live correction record — 9 September 2026
+
+The deployed observatory was updated to **2.0.0**. See [CHANGELOG.md](CHANGELOG.md) for cable-count corrections, dated source provenance, complete zero-based IODA pagination, Atlas timestamp/packet checks, per-source failures, searchable tables and versioned snapshots.
+
+**Repository boundary:** this update documents the live changes; it does not synchronize the application files below with live 2.0.0. Do not assume the repository code reproduces those corrections. No upstream data, credentials or new archival release are included.
+
+
 An independent scientific web observatory for exploring the physical and measured geography of internet infrastructure.
 
 The project keeps four evidence classes separate:
