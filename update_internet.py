@@ -48,7 +48,7 @@ def percentile(values,p):
 
 def point(f):
  g=f.get('geometry') or {}; c=g.get('coordinates') or [None,None]; p=f.get('properties') or {}
- return {"name":p.get('name') or p.get('landing_point') or p.get('id') or 'Landing point',"country":p.get('country') or p.get('country_name'),"lon":c[0],"lat":c[1],"cables":p.get('cables') or p.get('cable_count')}
+ return {"name":p.get('name') or p.get('landing_point') or p.get('id') or 'Landing point',"country":p.get('country') or p.get('country_name'),"lon":c[0],"lat":c[1],"cables":p.get('cables') if p.get('cables') is not None else p.get('cable_count')}
 landing_rows=[point(f) for f in landings.get('features',[]) if (f.get('geometry') or {}).get('type')=='Point']
 fac_rows=[{"id":x.get('id'),"name":x.get('name'),"city":x.get('city'),"country":x.get('country'),"lat":x.get('latitude'),"lon":x.get('longitude')} for x in facilities if x.get('latitude') is not None and x.get('longitude') is not None] if facilities else prior.get('facilities',[])
 ix_rows=[{"id":x.get('id'),"name":x.get('name'),"city":x.get('city'),"country":x.get('country'),"networks":x.get('net_count')} for x in exchanges] if exchanges else prior.get('exchanges',[])
